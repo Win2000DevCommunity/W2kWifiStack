@@ -1,0 +1,11 @@
+LIBRARY uxx
+EXPORTS
+    OpenThemeData=_OpenThemeData@8
+    CloseThemeData=_CloseThemeData@4
+    DrawThemeBackground=_DrawThemeBackground@24
+    DrawThemeText=_DrawThemeText@36
+    GetThemeBackgroundContentRect=_GetThemeBackgroundContentRect@24
+    GetThemePartSize=_GetThemePartSize@28
+    GetThemeColor=_GetThemeColor@20
+    IsThemeActive=_IsThemeActive@0
+    IsAppThemed=_IsAppThemed@0

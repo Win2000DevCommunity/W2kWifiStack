@@ -1,0 +1,3176 @@
+{
+ "wzcdlg.dll": {
+  "version": "5.1.2600.5512",
+  "osver": "5.1",
+  "subsystem": 2,
+  "imports": {
+   "msvcrt.dll": [
+    {
+     "name": "__CxxFrameHandler",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "wcscat",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "wcscpy",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "wcslen",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "_except_handler3",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "_wtoi",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "memmove",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "_purecall",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "realloc",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "malloc",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "wcscmp",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "_vsnprintf",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "??3@YAXPAX@Z",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "isxdigit",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "_ftol",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "wcsstr",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "wcsrchr",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "_wfullpath",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "strncmp",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "strstr",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "_snwprintf",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "_initterm",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "_adjust_fdiv",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "?terminate@@YAXXZ",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "__dllonexit",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "_onexit",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "??2@YAPAXI@Z",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "free",
+     "status": "ok",
+     "delay": false
+    }
+   ],
+   "atl.dll": [
+    {
+     "name": "#27(AtlHiMetricToPixel)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "#44(AtlModuleExtractCreateWndData)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "#43(AtlModuleAddCreateWndData)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "#32(AtlInternalQueryInterface)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "#16(AtlModuleInit)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "#30(AtlComPtrAssign)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "#58(AtlModuleAddTermFunc)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "#45(AtlModuleRegisterWndClassInfoW)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "#11(AtlUnadvise)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "#21(AtlModuleTerm)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "#10(AtlAdvise)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "#31(AtlComQIPtrAssign)",
+     "status": "ord-ok",
+     "delay": false
+    }
+   ],
+   "ntdll.dll": [
+    {
+     "name": "RtlGetElementGenericTable",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RtlInsertElementGenericTable",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RtlLookupElementGenericTable",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RtlEnumerateGenericTable",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RtlInitializeGenericTable",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RtlDeleteElementGenericTable",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RtlNumberGenericTableElements",
+     "status": "ok",
+     "delay": false
+    }
+   ],
+   "advapi32.dll": [
+    {
+     "name": "RegOpenKeyExW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RegCloseKey",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RegQueryValueExW",
+     "status": "ok",
+     "delay": false
+    }
+   ],
+   "crypt32.dll": [
+    {
+     "name": "CryptProtectData",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CryptUnprotectData",
+     "status": "ok",
+     "delay": false
+    }
+   ],
+   "gdi32.dll": [
+    {
+     "name": "CreateFontIndirectW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DeleteDC",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateSolidBrush",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetDeviceCaps",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetObjectW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RealizePalette",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SelectPalette",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SelectObject",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateCompatibleBitmap",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateCompatibleDC",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetBkColor",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetTextColor",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "Rectangle",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreatePen",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetStockObject",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetBkMode",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "ExtTextOutW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetCurrentObject",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DeleteObject",
+     "status": "ok",
+     "delay": false
+    }
+   ],
+   "kernel32.dll": [
+    {
+     "name": "FindNextFileW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "FindClose",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "EnterCriticalSection",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LeaveCriticalSection",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateProcessW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetTempPathW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetTempFileNameW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DeleteFileW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GlobalLock",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "WriteFile",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "FindFirstFileW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "lstrcpyW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetProcessId",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "RemoveDirectoryW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CopyFileW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "WaitForSingleObject",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetComputerNameW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SizeofResource",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LockResource",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LoadResource",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "FindResourceW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetLogicalDriveStringsW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetDriveTypeW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetWindowsDirectoryW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetDiskFreeSpaceExW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "MoveFileW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "QueryPerformanceCounter",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetTickCount",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetCurrentThreadId",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetSystemTimeAsFileTime",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "UnhandledExceptionFilter",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetUnhandledExceptionFilter",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "VirtualFree",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "VirtualAlloc",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "lstrcpynW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "TerminateProcess",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "MultiByteToWideChar",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "lstrcmpW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "lstrlenW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "InterlockedDecrement",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "InterlockedIncrement",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetLastError",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateDirectoryW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "lstrlenA",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LocalFree",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "FormatMessageW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetModuleHandleA",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetModuleHandleW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetProcAddress",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "HeapAlloc",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetProcessHeap",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "WideCharToMultiByte",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "HeapFree",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LoadLibraryW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetLastError",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetModuleFileNameW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "OutputDebugStringA",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "FreeLibrary",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "ProcessIdToSessionId",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetCurrentProcessId",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DisableThreadLibraryCalls",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetStringTypeExW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetThreadLocale",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "lstrcmpiW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DebugBreak",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "OutputDebugStringW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetUserDefaultLCID",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetUserDefaultUILanguage",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CloseHandle",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "ReadFile",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetFilePointer",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateFileW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetFileAttributesW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "FlushInstructionCache",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetCurrentProcess",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LoadLibraryA",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "Sleep",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "ExpandEnvironmentStringsW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GlobalUnlock",
+     "status": "ok",
+     "delay": false
+    }
+   ],
+   "ole32.dll": [
+    {
+     "name": "GetHGlobalFromStream",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetRunningObjectTable",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CoUninitialize",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "StringFromGUID2",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CoCreateInstance",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CoInitialize",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CoCreateGuid",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CLSIDFromString",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CoTaskMemFree",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateStreamOnHGlobal",
+     "status": "ok",
+     "delay": false
+    }
+   ],
+   "oleaut32.dll": [
+    {
+     "name": "#149(SysStringByteLen)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "#150(SysAllocStringByteLen)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "#3(SysReAllocString)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "#12(VariantChangeType)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "#418(OleLoadPicture)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "#7(SysStringLen)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "#6(SysFreeString)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "#2(SysAllocString)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "#4(SysAllocStringLen)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "#9(VariantClear)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "#162(LoadRegTypeLib)",
+     "status": "ord-ok",
+     "delay": false
+    }
+   ],
+   "rtutils.dll": [
+    {
+     "name": "TraceDeregisterW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "TraceRegisterExW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "TracePrintfA",
+     "status": "ok",
+     "delay": false
+    }
+   ],
+   "user32.dll": [
+    {
+     "name": "PostQuitMessage",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetWindowThreadProcessId",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "EnumChildWindows",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "EnumWindows",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetMessageW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "MessageBeep",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LoadBitmapW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "TranslateMessage",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "OffsetRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DispatchMessageW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LockWindowUpdate",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "UpdateWindow",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "WaitForInputIdle",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "PtInRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateWindowExW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetWindowTextA",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetDlgCtrlID",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DestroyWindow",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LoadIconW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetWindow",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SystemParametersInfoW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "MapWindowPoints",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetActiveWindow",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "MoveWindow",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetCursorPos",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LoadImageW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DrawIconEx",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DrawTextW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DrawFocusRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DialogBoxParamW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateDialogParamW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DrawFrameControl",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetDlgItemTextW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetSystemMetrics",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetPropW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetFocus",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetWindowTextW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetDlgItem",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetWindowTextW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetWindowTextLengthW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LoadStringW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CharNextW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetPropW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RegisterWindowMessageW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetWindowLongW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "EndDialog",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetDesktopWindow",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetWindowLongW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "MessageBoxW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "PostMessageW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "IsWindow",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CharLowerW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "wvsprintfW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "wsprintfW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SendMessageW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetClassNameW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetMenu",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetWindowPos",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetWindowRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetClientRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "ScreenToClient",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetDC",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "InvalidateRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "ShowWindow",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetTimer",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "KillTimer",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "IsWindowEnabled",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "EnableWindow",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetFocus",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetParent",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "AdjustWindowRectEx",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "TrackMouseEvent",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetCursor",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LoadCursorW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "WinHelpW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CopyRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetSysColor",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DestroyIcon",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "ReleaseDC",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SendDlgItemMessageW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DefWindowProcW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "FillRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetSysColorBrush",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CallWindowProcW",
+     "status": "ok",
+     "delay": false
+    }
+   ],
+   "shell32.dll": [
+    {
+     "name": "SHGetFolderPathW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "ShellExecuteW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SHGetSpecialFolderPathW",
+     "status": "ok",
+     "delay": false
+    }
+   ],
+   "shlwapi.dll": [
+    {
+     "name": "PathFileExistsW",
+     "status": "ok",
+     "delay": false
+    }
+   ],
+   "uxtheme.dll": [
+    {
+     "name": "CloseThemeData",
+     "status": "xp-only",
+     "delay": false
+    },
+    {
+     "name": "IsAppThemed",
+     "status": "xp-only",
+     "delay": false
+    },
+    {
+     "name": "OpenThemeData",
+     "status": "xp-only",
+     "delay": false
+    },
+    {
+     "name": "DrawThemeText",
+     "status": "xp-only",
+     "delay": false
+    },
+    {
+     "name": "GetThemeBackgroundContentRect",
+     "status": "xp-only",
+     "delay": false
+    },
+    {
+     "name": "DrawThemeBackground",
+     "status": "xp-only",
+     "delay": false
+    },
+    {
+     "name": "GetThemePartSize",
+     "status": "xp-only",
+     "delay": false
+    },
+    {
+     "name": "GetThemeColor",
+     "status": "xp-only",
+     "delay": false
+    },
+    {
+     "name": "IsThemeActive",
+     "status": "xp-only",
+     "delay": false
+    }
+   ],
+   "msimg32.dll": [
+    {
+     "name": "GradientFill",
+     "status": "ok",
+     "delay": false
+    }
+   ],
+   "winhttp.dll": [
+    {
+     "name": "WinHttpCrackUrl",
+     "status": "ok",
+     "delay": false
+    }
+   ],
+   "wzcsapi.dll": [
+    {
+     "name": "WZCPassword2Key",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "WZCProviderDeleteWirelessProfile",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "GetEncryptionForAdapter",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "GetSignalStrengthForAdapter",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "WZCEapolQueryState",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "WZCProviderCreateConnectionProperties",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "#61(MIDL_user_free)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "ReadEapcfgList",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "EapcfgNodeFromKey",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "WZCGetEapUserInfo",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "WZCEapolGetCustomAuthData",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "WZCEapolUIResponse",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DtlDestroyList",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "WZCEapolFreeState",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "WZCProviderCreateUserProperties",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "WZCEapolSetCustomAuthData",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "WZCEapolSetInterfaceParams",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "#60(MIDL_user_allocate)",
+     "status": "ord-ok",
+     "delay": false
+    },
+    {
+     "name": "WZCEapolGetInterfaceParams",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DestroyEapcfgNode",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "WZCSetInterface",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "WZCQueryInterface",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "WZCRefreshInterface",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "WZCGetSPResModule",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "WZCDeleteIntfObj",
+     "status": "ok",
+     "delay": false
+    }
+   ],
+   "netshell.dll": [
+    {
+     "name": "HrGetNetConExtendedStatusFromGuid",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "HrIsIpStateCheckingEnabled",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "HrGetStatusStringFromNetConExtendedStatus",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "RaiseSupportDialog",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "NormalizeExtendedStatus",
+     "status": "missing",
+     "delay": false
+    }
+   ]
+  },
+  "w2k_has_module": true
+ },
+ "uxtheme.dll": {
+  "version": "6.0.2900.5512",
+  "osver": "5.1",
+  "subsystem": 2,
+  "imports": {
+   "advapi32.dll": [
+    {
+     "name": "CryptVerifySignatureW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CryptHashData",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CryptImportKey",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CryptDestroyKey",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CryptDestroyHash",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CryptReleaseContext",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CryptAcquireContextW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CryptCreateHash",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RegQueryValueExW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RegOpenCurrentUser",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "OpenProcessToken",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetTokenInformation",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RegCreateKeyExW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RegEnumValueW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RegDeleteValueW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "OpenThreadToken",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "ImpersonateLoggedOnUser",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RevertToSelf",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RegSetValueExW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RegOpenKeyExW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RegCloseKey",
+     "status": "ok",
+     "delay": false
+    }
+   ],
+   "gdi32.dll": [
+    {
+     "name": "Rectangle",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetStockObject",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateSolidBrush",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreatePen",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "IntersectClipRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetBkColor",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "ExtTextOutW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetBkColor",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "PathToRegion",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateFontIndirectW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "PtInRegion",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "Arc",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetObjectW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DeleteDC",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "StretchBlt",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetStretchBltMode",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetLayout",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateCompatibleDC",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetDeviceCaps",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetLayout",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RoundRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetTextColor",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetBkMode",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetRgnBox",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateRectRgnIndirect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreatePatternBrush",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetTextExtentPoint32W",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetBrushOrgEx",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetClipBox",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "ExcludeClipRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetTextAlign",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetTextAlign",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateCompatibleBitmap",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RectVisible",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateFontW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetDIBits",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateDIBSection",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "ExtCreateRegion",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CombineRgn",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "OffsetRgn",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateBitmap",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetTextColor",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "StrokeAndFillPath",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "AbortPath",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetTextMetricsW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetViewportOrgEx",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetViewportOrgEx",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GdiGradientFill",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GdiDrawStream",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "ClearBitmapAttributes",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "BeginPath",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "Ellipse",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "EndPath",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SelectClipPath",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "BitBlt",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SelectClipRgn",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateRectRgn",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetClipRgn",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SelectObject",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateDIBitmap",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetDIBits",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetRegionData",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DeleteObject",
+     "status": "ok",
+     "delay": false
+    }
+   ],
+   "kernel32.dll": [
+    {
+     "name": "QueryPerformanceCounter",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetTickCount",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetSystemTimeAsFileTime",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "TerminateProcess",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "IsBadCodePtr",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetUnhandledExceptionFilter",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SizeofResource",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LoadResource",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LockResource",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetFileAttributesW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "ReadFile",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetFileSize",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "ExpandEnvironmentStringsW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetProcAddress",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "ReleaseActCtx",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "DeactivateActCtx",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "ActivateActCtx",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "FindFirstFileW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "FindNextFileW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "FindClose",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "IsBadStringPtrW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "IsBadWritePtr",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "WaitForSingleObject",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetExitCodeThread",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateFileMappingW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "ExitThread",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "IsDebuggerPresent",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetACP",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "MapViewOfFile",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetCurrentProcess",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DuplicateHandle",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateSemaphoreW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "UnmapViewOfFile",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetSystemDirectoryW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetFullPathNameW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "InterlockedExchange",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetModuleHandleW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GlobalAlloc",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GlobalLock",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GlobalUnlock",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GlobalReAlloc",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GlobalFree",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "InterlockedCompareExchange",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "InterlockedDecrement",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "IsBadReadPtr",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "InterlockedIncrement",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "lstrcmpW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetSystemInfo",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "VirtualFree",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetUserDefaultUILanguage",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetFileTime",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LoadLibraryW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LocalAlloc",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetCurrentThread",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateThread",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "FreeLibrary",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LocalFree",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "FreeLibraryAndExitThread",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "lstrcpynW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "VirtualAlloc",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetLastError",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetAtomNameW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetLastError",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "MulDiv",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetCurrentThreadId",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetCurrentProcessId",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetModuleFileNameW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateFileW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "TlsAlloc",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "TlsFree",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "TlsGetValue",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "TlsSetValue",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "lstrcmpiW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "lstrlenW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "WriteFile",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "WideCharToMultiByte",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DeleteCriticalSection",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "InitializeCriticalSectionAndSpinCount",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LeaveCriticalSection",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "EnterCriticalSection",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CloseHandle",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateActCtxW",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "LoadLibraryExW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetStringTypeW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetFilePointer",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "FindResourceW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "AddAtomW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DeleteAtom",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "MultiByteToWideChar",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CompareStringW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "UnhandledExceptionFilter",
+     "status": "ok",
+     "delay": false
+    }
+   ],
+   "msvcrt.dll": [
+    {
+     "name": "wcsstr",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "swscanf",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "wcschr",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "_vsnwprintf",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "memmove",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "free",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "??2@YAPAXI@Z",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "realloc",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "_wsplitpath",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "_ftol",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "floor",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "_adjust_fdiv",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "malloc",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "_initterm",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "_except_handler3",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "??3@YAXPAX@Z",
+     "status": "ok",
+     "delay": false
+    }
+   ],
+   "ntdll.dll": [
+    {
+     "name": "NtConnectPort",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RtlInitUnicodeString",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "NtRequestWaitReplyPort",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RtlUnhandledExceptionFilter",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "RtlCreateUserThread",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "NtQueryInformationProcess",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RtlInitializeCriticalSection",
+     "status": "ok",
+     "delay": false
+    }
+   ],
+   "user32.dll": [
+    {
+     "name": "GetSubMenu",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LoadMenuW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "NotifyWinEvent",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "InvertRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DrawFrameControl",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetTimer",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetDoubleClickTime",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetMessagePos",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DispatchMessageW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "TranslateMessage",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CallMsgFilterW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetMessageW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "ShowCaret",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "KillTimer",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetKeyState",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "EnableWindow",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetScrollInfo",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DestroyMenu",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "TrackPopupMenuEx",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SystemParametersInfoA",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SystemParametersInfoW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "AdjustWindowRectEx",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RegisterUserApiHook",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "UnregisterUserApiHook",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "GetScrollBarInfo",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetClassInfoW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LoadCursorW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RegisterClassW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CreateWindowExW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetWindowTextW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DestroyWindow",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "IsServerSideWindow",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "LoadStringW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "PaintMenuBar",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "SetWindowPos",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetMenuBarInfo",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetMenuItemCount",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DrawMenuBar",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "TrackMouseEvent",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DrawIconEx",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "IsWindowVisible",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DrawEdge",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetCapture",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "MsgWaitForMultipleObjectsEx",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "PeekMessageW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "ReleaseCapture",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetCapture",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LoadIconW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "InflateRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CalcMenuBar",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "GetForegroundWindow",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "IsZoomed",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "MonitorFromWindow",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetMonitorInfoW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "InvalidateRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DrawTextW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetClientRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetSysColorBrush",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "IsWindowInDestroy",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "SetWindowRgn",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "WindowFromDC",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetParent",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetWindowInfo",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetMenuItemInfoW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DefWindowProcW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DefFrameProcW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "OffsetRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetWindowRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "InternalGetWindowText",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetWindowTextW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetRectEmpty",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetSysColor",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetWindowRgnBox",
+     "status": "missing",
+     "delay": false
+    },
+    {
+     "name": "GetClassLongW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetTitleBarInfo",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetSystemMenu",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetMenuItemInfoW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SendMessageW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetDCEx",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "IsRectEmpty",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetAncestor",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "MapWindowPoints",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetDesktopWindow",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "PostMessageW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetSysColors",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetDC",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetClassNameW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "EnumDesktopsW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "OpenDesktopW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "EnumDesktopWindows",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CloseDesktop",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetWindow",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "EnumChildWindows",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetWindowLongW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetWindowLongW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "RemovePropW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetPropW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetPropW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetWindowThreadProcessId",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "DrawTextExW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetWindowDC",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "ReleaseDC",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetGUIThreadInfo",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetProcessWindowStation",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetUserObjectInformationW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetSystemMetrics",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CopyRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "PtInRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "IntersectRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "FillRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SetRect",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "IsWindow",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "IsChild",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "CharNextW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "SendMessageTimeoutW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "GetThreadDesktop",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "EnumDisplaySettingsW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "EnumDisplayDevicesW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "LoadImageW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "IsCharAlphaNumericW",
+     "status": "ok",
+     "delay": false
+    },
+    {
+     "name": "IsIconic",
+     "status": "ok",
+     "delay": false
+    }
+   ]
+  },
+  "w2k_has_module": false
+ }
+}

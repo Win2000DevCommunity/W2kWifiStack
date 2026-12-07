@@ -1,0 +1,4 @@
+LIBRARY wlcompat.dll
+EXPORTS
+GetProcessId=_GetProcessId@4 @1
+WlCompatBuildId=_WlCompatBuildId@0 @2

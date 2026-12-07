@@ -1,0 +1,18 @@
+LIBRARY gdi32.dll
+EXPORTS
+StretchDIBits@52
+CreateSolidBrush@4
+DeleteObject@4
+SelectObject@8
+CreateFontW@56
+SetBkMode@8
+SetTextColor@8
+SetBkColor@8
+GetStockObject@4
+CreatePen@12
+Ellipse@20
+Arc@36
+Rectangle@20
+RoundRect@28
+MoveToEx@16
+LineTo@12

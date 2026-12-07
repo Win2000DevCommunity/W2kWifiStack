@@ -1,0 +1,27 @@
+LIBRARY wzx
+EXPORTS
+    WZCEapolQueryState=wzcsapi.WZCEapolQueryState
+    ord61=wzcsapi.#61 @61 NONAME
+    ReadEapcfgList=wzcsapi.ReadEapcfgList
+    EapcfgNodeFromKey=wzcsapi.EapcfgNodeFromKey
+    WZCGetEapUserInfo=wzcsapi.WZCGetEapUserInfo
+    WZCEapolGetCustomAuthData=wzcsapi.WZCEapolGetCustomAuthData
+    WZCEapolUIResponse=wzcsapi.WZCEapolUIResponse
+    DtlDestroyList=wzcsapi.DtlDestroyList
+    WZCEapolFreeState=wzcsapi.WZCEapolFreeState
+    WZCEapolSetCustomAuthData=wzcsapi.WZCEapolSetCustomAuthData
+    WZCEapolSetInterfaceParams=wzcsapi.WZCEapolSetInterfaceParams
+    ord60=wzcsapi.#60 @60 NONAME
+    WZCEapolGetInterfaceParams=wzcsapi.WZCEapolGetInterfaceParams
+    DestroyEapcfgNode=wzcsapi.DestroyEapcfgNode
+    WZCSetInterface=wzcsapi.WZCSetInterface
+    WZCQueryInterface=wzcsapi.WZCQueryInterface
+    WZCRefreshInterface=wzcsapi.WZCRefreshInterface
+    WZCDeleteIntfObj=wzcsapi.WZCDeleteIntfObj
+    WZCGetSPResModule=_WZCGetSPResModule@4
+    WZCPassword2Key=_WZCPassword2Key@8
+    WZCProviderDeleteWirelessProfile=_WZCProviderDeleteWirelessProfile@20
+    GetEncryptionForAdapter=_GetEncryptionForAdapter@20
+    GetSignalStrengthForAdapter=_GetSignalStrengthForAdapter@24
+    WZCProviderCreateConnectionProperties=_WZCProviderCreateConnectionProperties@20
+    WZCProviderCreateUserProperties=_WZCProviderCreateUserProperties@20

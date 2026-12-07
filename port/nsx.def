@@ -1,0 +1,7 @@
+LIBRARY nsx
+EXPORTS
+    HrGetNetConExtendedStatusFromGuid=_HrGetNetConExtendedStatusFromGuid@12
+    HrIsIpStateCheckingEnabled=_HrIsIpStateCheckingEnabled@4
+    HrGetStatusStringFromNetConExtendedStatus=_HrGetStatusStringFromNetConExtendedStatus@12
+    RaiseSupportDialog=_RaiseSupportDialog@16
+    NormalizeExtendedStatus=_NormalizeExtendedStatus@8

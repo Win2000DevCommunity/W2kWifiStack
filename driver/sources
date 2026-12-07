@@ -1,0 +1,7 @@
+TARGETNAME=vwifi
+TARGETTYPE=DRIVER
+TARGETPATH=obj
+# Build inside the Windows 2000 DDK "checked/free build" environment:
+#   setenv %DDKROOT% ; cd here ; build -cZ
+# Produces vwifi.sys (NDIS 5.0 miniport). Install with vwifi.inf.
+SOURCES=vwifi.c

@@ -1,0 +1,9 @@
+/export:CloseThemeData
+/export:IsAppThemed
+/export:OpenThemeData
+/export:DrawThemeText
+/export:GetThemeBackgroundContentRect
+/export:DrawThemeBackground
+/export:GetThemePartSize
+/export:GetThemeColor
+/export:IsThemeActive

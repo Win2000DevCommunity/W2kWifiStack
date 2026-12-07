@@ -1,0 +1,34 @@
+LIBRARY wzx
+EXPORTS
+    MIDL_user_allocate=_MIDL_user_allocate@4 @60
+    MIDL_user_free=_MIDL_user_free@4 @61
+    WzxStashKey=_WzxStashKey@16 @200
+    DestroyEapcfgNode=_DestroyEapcfgNode@4 @201
+    DtlDestroyList=_DtlDestroyList@8 @202
+    EapcfgNodeFromKey=_EapcfgNodeFromKey@8 @203
+    GetEncryptionForAdapter=_GetEncryptionForAdapter@20 @204
+    GetModeForAdapter=_GetModeForAdapter@20 @205
+    GetSSIDForAdapter=_GetSSIDForAdapter@20 @206
+    GetSignalStrengthForAdapter=_GetSignalStrengthForAdapter@24 @207
+    ReadEapcfgList=_ReadEapcfgList@4 @208
+    WZCDeleteIntfObj=_WZCDeleteIntfObj@4 @209
+    WZCEapolFreeState=_WZCEapolFreeState@4 @210
+    WZCEapolGetCustomAuthData=_WZCEapolGetCustomAuthData@28 @211
+    WZCEapolGetInterfaceParams=_WZCEapolGetInterfaceParams@20 @212
+    WZCEapolQueryState=_WZCEapolQueryState@12 @213
+    WZCEapolSetCustomAuthData=_WZCEapolSetCustomAuthData@28 @214
+    WZCEapolSetInterfaceParams=_WZCEapolSetInterfaceParams@20 @215
+    WZCEapolUIResponse=_WZCEapolUIResponse@664 @216
+    WZCGetDlgResModule=_WZCGetDlgResModule@4 @217
+    WZCGetEapUserInfo=_WZCGetEapUserInfo@28 @218
+    WZCGetSPResModule=_WZCGetSPResModule@4 @219
+    WZCPassword2Key=_WZCPassword2Key@8 @220
+    WZCProviderCreateConnectionProperties=_WZCProviderCreateConnectionProperties@20 @221
+    WZCProviderCreateUserProperties=_WZCProviderCreateUserProperties@20 @222
+    WZCProviderDeleteWirelessProfile=_WZCProviderDeleteWirelessProfile@20 @223
+    WZCQueryInterface=_WZCQueryInterface@16 @224
+    WZCRefreshInterface=_WZCRefreshInterface@16 @225
+    WZCSetInterface=_WZCSetInterface@16 @226
+    WzxShowAdvanced=_WzxShowAdvanced@4 @227
+    WzxShowPreferred=_WzxShowPreferred@4 @228
+    WzxGetTargetSsid=_WzxGetTargetSsid@8 @233

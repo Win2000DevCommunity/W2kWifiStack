@@ -1,0 +1,63 @@
+; vwifi.inf - install the software 802.11 test miniport on Windows 2000.
+; Root-enumerated virtual adapter (no PCI device). Add via Control Panel ->
+; Add/Remove Hardware -> add a new device -> have disk -> this INF.
+[Version]
+Signature  = "$Windows NT$"
+Class      = Net
+ClassGUID  = {4D36E972-E325-11CE-BFC1-08002BE10318}
+Provider   = %Provider%
+DriverVer  = 01/01/2025,5.0.0.1
+
+[Manufacturer]
+%Provider% = VWifi
+
+[VWifi]
+%vwifi.Desc% = vwifi.ndi, vwifi
+
+[vwifi.ndi]
+AddReg      = vwifi.reg, vwifi.params
+Characteristics = 0x4 ; NCF_VIRTUAL
+CopyFiles   = vwifi.copy
+BusType     = 15      ; Internal
+
+[vwifi.ndi.Services]
+AddService  = vwifi, 2, vwifi.service
+
+[vwifi.service]
+DisplayName   = %vwifi.Desc%
+ServiceType   = 1
+StartType     = 3
+ErrorControl  = 1
+ServiceBinary = %12%\vwifi.sys
+
+[vwifi.reg]
+HKR, Ndi,            Service,    0, "vwifi"
+HKR, Ndi\Interfaces, UpperRange, 0, "ndis5"
+HKR, Ndi\Interfaces, LowerRange, 0, "ethernet"
+HKR, ,               MediaType,  0, "802.3"
+
+[vwifi.params]
+; default simulated networks (driver also has built-in defaults)
+HKR, Parameters, Ssid0,    0, "Cafe-Guest"
+HKR, Parameters, Privacy0, 0x10001, 0
+HKR, Parameters, Rssi0,    0x10001, 52
+HKR, Parameters, Ssid1,    0, "HOME-5A2C"
+HKR, Parameters, Privacy1, 0x10001, 1
+HKR, Parameters, Rssi1,    0x10001, 61
+
+[vwifi.copy]
+vwifi.sys
+
+[SourceDisksNames]
+1 = %DiskName%,,,
+
+[SourceDisksFiles]
+vwifi.sys = 1
+
+[DestinationDirs]
+vwifi.copy = 12   ; %SystemRoot%\system32\drivers
+
+[Strings]
+Provider   = "W2K WiFi Compat Lab"
+vwifi.Desc = "VWIFI Test 802.11 Adapter (simulated)"
+DiskName   = "VWIFI Test Miniport Disk"

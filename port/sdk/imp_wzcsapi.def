@@ -1,0 +1,7 @@
+LIBRARY wzcsapi.dll
+EXPORTS
+WZCEnumInterfaces@8
+WZCQueryInterface@16
+WZCSetInterface@16
+WZCRefreshInterface@16
+WZCDeleteIntfObj@4

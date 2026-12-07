@@ -1,0 +1,5 @@
+EXPORTS
+    MIDL_user_allocate=_MIDL_user_allocate@4 @60
+    MIDL_user_free=_MIDL_user_free@4 @61
+    WzxStashKey=_WzxStashKey@16 @200
+    WzxGetTargetSsid=_WzxGetTargetSsid@8 @233

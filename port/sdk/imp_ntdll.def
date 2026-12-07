@@ -1,0 +1,7 @@
+LIBRARY ntdll.dll
+EXPORTS
+NtQueryInformationProcess@20
+RtlNtStatusToDosError@4
+NtLoadDriver@4
+NtUnloadDriver@4
+RtlInitUnicodeString@8

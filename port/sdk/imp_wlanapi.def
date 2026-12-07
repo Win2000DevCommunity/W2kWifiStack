@@ -1,0 +1,10 @@
+LIBRARY wlanapi.dll
+EXPORTS
+WlanOpenHandle@16
+WlanCloseHandle@8
+WlanEnumInterfaces@12
+WlanScan@20
+WlanGetAvailableNetworkList@20
+WlanGetNetworkBssList@28
+WlanFreeMemory@4
+WlanQueryInterface@28
