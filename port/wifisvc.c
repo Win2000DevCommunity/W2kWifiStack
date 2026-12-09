@@ -586,11 +586,15 @@ static int g_detectedShown=0;
 static const WCHAR* rssi_word(int dbm){
     if(dbm>=-57) return L"Excellent"; if(dbm>=-68) return L"Good";
     if(dbm>=-80) return L"Low"; return L"Poor"; }
+/* u62: does a wireless adapter exist at all? XP shows no tray icon for a connection whose
+ * adapter is absent, disabled or broken (see WndProc), so the tray needs this separately from
+ * "associated". A disabled or unplugged adapter cannot be opened, so it counts as absent. */
+static int g_wlPresent = 0;
 static int adapter_associated(void){
-    HKEY k; char name[300]; DWORD idx,nl; int assoc=0;
+    HKEY k; char name[300]; DWORD idx,nl; int assoc=0, present=0;
     if(RegOpenKeyExA((HKEY)0x80000002,
         "SYSTEM\\CurrentControlSet\\Control\\Network\\{4D36E972-E325-11CE-BFC1-08002BE10318}",
-        0,0x20019,&k)!=0) return 0;
+        0,0x20019,&k)!=0){ g_wlPresent=0; return 0; }
     for(idx=0;;idx++){
         char dev[320]; int i,j; HANDLE h; DWORD oid,br,pm; BYTE sb[64];
         nl=sizeof(name);
@@ -602,6 +606,7 @@ static int adapter_associated(void){
         if(h==(HANDLE)-1) continue;
         oid=0x00010202u; pm=0; br=0;
         if(DeviceIoControl(h,0x00170002u,&oid,4,&pm,4,&br,0) && pm==1){
+            present=1;                                   /* NdisPhysicalMediumWirelessLan */
             oid=0x0D010102u; br=0;
             if(DeviceIoControl(h,0x00170002u,&oid,4,sb,sizeof(sb),&br,0)){
                 DWORD slv=*(DWORD*)sb;
@@ -624,6 +629,7 @@ static int adapter_associated(void){
         CloseHandle(h);
     }
     RegCloseKey(k);
+    g_wlPresent = present;
     return assoc;
 }
 static int query_state(void){
@@ -637,8 +643,12 @@ static int query_state(void){
         return r;
     }
     { static int acnt=0; static int acached=0;
-      if((acnt++ % 13)==0) acached=adapter_associated();
+      if((acnt++ % 13)==0) acached=adapter_associated();   /* also refreshes g_wlPresent (~2 s) */
       if(acached) return ST_CONN; }
+    /* u62: no wireless adapter -> no icon, like XP. Before, this fell through to our own
+     * \\.\WLSET helper, which is always loaded, so a PC without any WiFi card still showed a
+     * red-X "Not connected" icon. */
+    if(!g_wlPresent) return ST_NODEV;
     h=CreateFileA("\\\\.\\WLSET", 0xC0000000u, 3, 0, 3, 0, 0);
     if(h!=(HANDLE)-1){
         UCHAR ws[8]; DWORD n=0; r=ST_DISC;
@@ -725,23 +735,35 @@ static void launch_or_focus(void){
     launch_sibling(g_vanExe);
 }
 
-/* ---- real traffic for the tray animation (u61) -----------------------------------------
- * The connected icon used to step through a FIXED pseudo-random frame pattern
- * ({0,1,0,2,1,3,...}) every 150 ms, so it blinked non-stop whether or not a single packet moved.  XP's icon only
- * lights its little screens when data really moves: the front screen when sending, the back
- * screen when receiving.  Now a small worker thread samples the adapter's own frame counters
- * (OID_GEN_XMIT_OK / OID_GEN_RCV_OK) and the timer shows
- *     frame 0 = idle (both dark) | 1 = sending | 2 = receiving | 3 = both
- * Each lit screen is held ~0.45 s (3 ticks), so a busy link reads as steady activity and a
- * lone packet as one calm blink instead of strobing.  The counters are read OFF the UI thread:
- * an OID query on a slow USB card can stall behind a scan, and that must never freeze the icon
- * (the same reason the scanner lives on a worker). */
-#define OID_GEN_XMIT_OK  0x00020101u
-#define OID_GEN_RCV_OK   0x00020102u
-#define ACT_HOLD_TICKS   3
-static volatile int g_txSeen = 0, g_rxSeen = 0;   /* set by the sampler, consumed by the timer */
-static int   g_txHold = 0, g_rxHold = 0;
-static HICON g_lastIcon = 0;                      /* icon the shell currently shows */
+/* ---- tray icon: XP's LAN activity logic, with the Windows 2000 icons (u62) -----------------
+ * Reverse-engineered from XP SP3 netshell.dll with its matching netshell.pdb, not guessed:
+ *   CNetStatisticsCentral::HrCreateStatisticsEngineForEntry
+ *       SetTimer(NULL, 0x1E26, 1000, TimerCallback)          -> one sample per SECOND
+ *   CLanStatEngine::HrUpdateData -> NdisQueryStatistics      (OIDs via IOCTL to \\.\{GUID})
+ *       PacketsSent             = OID_GEN_XMIT_OK
+ *       DirectedPacketsReceived = OID_GEN_DIRECTED_FRAMES_RCV   (unicast only: broadcast and
+ *                                                              multicast chatter is NOT counted)
+ *       flags = 0x40000000 if PacketsSent changed since the previous sample   (transmitting)
+ *             | 0x80000000 if DirectedPacketsReceived changed               (receiving)
+ *       The first sample compares against zero, so both light for one second on connect.
+ *   CNetStatisticsEngine::UpdateStatistics: the icon is touched only when the flags CHANGE.
+ *   CConnectionTrayStats::OnStatisticsChanged -> IGetCurrentConnectionTrayIconId, LAN branch:
+ *       193 idle (both screens dark) | 191 transmitting (FRONT screen lit)
+ *       | 192 receiving (BACK screen lit) | 190 both
+ *   The Windows 2000 frames we keep have the very same layout, so they map one to one:
+ *       g_frames[0] idle | [1] front lit = sending | [2] back lit = receiving | [3] both
+ * The u61 build sampled every 150 ms with a 0.45 s hold and counted ALL received frames; XP
+ * samples once a second and holds each frame for the whole second by construction.
+ * The counters are read on a worker thread: an OID query on a slow USB card can stall behind a
+ * scan, and that must never freeze the icon. */
+#define OID_GEN_XMIT_OK             0x00020101u
+#define OID_GEN_RCV_OK              0x00020102u
+#define OID_GEN_DIRECTED_FRAMES_RCV 0x00020208u
+#define XP_STATS_PERIOD_MS          1000           /* netshell's statistics timer */
+#define XP_FLAG_TRANSMITTING        0x40000000u
+#define XP_FLAG_RECEIVING           0x80000000u
+static volatile DWORD g_actFlags = 0;              /* flags of the latest 1 s sample */
+static HICON g_lastIcon = 0;                        /* icon the shell currently shows */
 
 /* \\.\{GUID} of the first wireless adapter (same selection as adapter_associated). */
 static int find_wl_dev(char* dev){
@@ -773,13 +795,16 @@ static int read_counter(HANDLE h, DWORD oid, DWORD* lo, DWORD* hi){
     return 1;
 }
 static DWORD WINAPI traffic_sampler(PVOID arg){
-    char dev[320]; HANDLE h = (HANDLE)-1; int primed = 0;
+    char dev[320]; HANDLE h = (HANDLE)-1; int useDirected = 1, warned = 0;
     DWORD txl=0, txh=0, rxl=0, rxh=0, ptxl=0, ptxh=0, prxl=0, prxh=0;
     (void)arg;
     for(;;){
-        Sleep(150);
-        if(*(volatile int*)&g_state != ST_CONN){          /* nothing to show: stay idle + cheap */
-            primed = 0;
+        Sleep(XP_STATS_PERIOD_MS);                            /* XP: one sample per second */
+        if(*(volatile int*)&g_state != ST_CONN){
+            /* XP drops the statistics engine when the connection goes away and the next one
+             * starts from zero -- hence the one-second "both" frame right after connecting. */
+            ptxl = ptxh = prxl = prxh = 0;
+            g_actFlags = 0;
             if(h != (HANDLE)-1){ CloseHandle(h); h = (HANDLE)-1; }
             continue;
         }
@@ -787,17 +812,27 @@ static DWORD WINAPI traffic_sampler(PVOID arg){
             if(!find_wl_dev(dev)){ Sleep(1000); continue; }
             h = CreateFileA(dev, 0xC0000000u, 3, 0, 3, 0, 0);
             if(h == (HANDLE)-1){ Sleep(1000); continue; }
-            primed = 0;
+            useDirected = 1;
         }
-        if(!read_counter(h, OID_GEN_XMIT_OK, &txl, &txh) || !read_counter(h, OID_GEN_RCV_OK, &rxl, &rxh)){
-            CloseHandle(h); h = (HANDLE)-1; primed = 0;    /* adapter went away: re-find it */
+        if(!read_counter(h, OID_GEN_XMIT_OK, &txl, &txh)){     /* XP: PacketsSent */
+            CloseHandle(h); h = (HANDLE)-1;                    /* adapter went away: re-find it */
             continue;
         }
-        if(primed){
-            if(txl != ptxl || txh != ptxh) g_txSeen = 1;
-            if(rxl != prxl || rxh != prxh) g_rxSeen = 1;
+        if(useDirected && !read_counter(h, OID_GEN_DIRECTED_FRAMES_RCV, &rxl, &rxh)){
+            /* XP: DirectedPacketsReceived. This OID is optional for NDIS 5 miniports; on real XP
+             * a driver without it never lights the receive screen. We fall back to all received
+             * frames instead -- the one deliberate difference -- and say so in the log. */
+            useDirected = 0;
+            prxl = prxh = 0;
+            if(!warned){ warned = 1; L("tray: driver lacks OID_GEN_DIRECTED_FRAMES_RCV -> using OID_GEN_RCV_OK\r\n"); }
         }
-        ptxl = txl; ptxh = txh; prxl = rxl; prxh = rxh; primed = 1;
+        if(!useDirected && !read_counter(h, OID_GEN_RCV_OK, &rxl, &rxh)){
+            CloseHandle(h); h = (HANDLE)-1;
+            continue;
+        }
+        g_actFlags = ((txl != ptxl || txh != ptxh) ? XP_FLAG_TRANSMITTING : 0)
+                   | ((rxl != prxl || rxh != prxh) ? XP_FLAG_RECEIVING    : 0);
+        ptxl = txl; ptxh = txh; prxl = rxl; prxh = rxh;
     }
 }
 
@@ -831,15 +866,24 @@ static LRESULT WINAPI WndProc(HWND h, UINT m, WPARAM w, LPARAM l){
         changed=0;
         { int s=query_state(); if(s!=g_state){ g_state=s; changed=1; } }
         flush_wlset_log(g_state==ST_AUTH || changed);
+        if(g_state==ST_NODEV){
+            /* XP, CConFoldEntry::FShouldHaveTrayIconDisplayed: a connection whose adapter is not
+             * present / disabled / malfunctioning (NETCON_STATUS 4, 0/5, 6) gets NO tray icon;
+             * only media-disconnected (7), invalid address (11), connected (2) and the
+             * authentication states (8-10, 12) show one. Remove ours until an adapter appears. */
+            if(g_shown){
+                g_nid.uFlags=0; Shell_NotifyIconW(NIM_DELETE,&g_nid);
+                g_shown=0; g_lastIcon=0;
+                L("tray: no wireless adapter -> icon hidden (XP behaviour)\r\n");
+            }
+            return 0;
+        }
         if(g_state==ST_CONN){
-            int f;
-            /* u61: light the screens from REAL traffic (see traffic_sampler), not a fixed pattern */
-            if(g_txSeen){ g_txSeen = 0; g_txHold = ACT_HOLD_TICKS; }
-            if(g_rxSeen){ g_rxSeen = 0; g_rxHold = ACT_HOLD_TICKS; }
-            f = (g_txHold > 0 ? 1 : 0) | (g_rxHold > 0 ? 2 : 0);  /* 0 idle 1 send 2 recv 3 both */
-            if(g_txHold > 0) g_txHold--;
-            if(g_rxHold > 0) g_rxHold--;
-            ic=g_frames[f];
+            /* u62: XP's LAN rule -- the frame is a pure function of the latest 1 s sample's flags
+             * (see traffic_sampler), so it changes at most once a second. */
+            DWORD fl = g_actFlags;
+            int f = ((fl & XP_FLAG_TRANSMITTING) ? 1 : 0) | ((fl & XP_FLAG_RECEIVING) ? 2 : 0);
+            ic = g_frames[f];
             tp=0; wapp(tipbuf,&tp,L"Wireless Network Connection",126);
             if(g_curSsidLen>0){ wapp(tipbuf,&tp,L" (",126); wapp_ascii(tipbuf,&tp,g_curSsid,g_curSsidLen,126); wapp(tipbuf,&tp,L")",126); }
             if(g_curSpeedMbps>0){ wapp(tipbuf,&tp,L"\r\nSpeed: ",126); wapp_num(tipbuf,&tp,g_curSpeedMbps,126);
@@ -1040,8 +1084,8 @@ static void run_tray(void){
     g_nid.hWnd=h; g_nid.uID=1;
     g_nid.uCallbackMessage=WM_APP;
     SetTimer(h,1,150,0);
-    CreateThread(0, 0, (PVOID)traffic_sampler, 0, 0, 0);   /* u61: real send/receive activity */
-    L("tray: traffic-driven activity icon (u61)\r\n");
+    CreateThread(0, 0, (PVOID)traffic_sampler, 0, 0, 0);   /* u62: XP-exact 1 s statistics sampler */
+    L("tray: XP LAN activity logic on the W2K icons (u62: 1 s sample, XMIT_OK + DIRECTED_FRAMES_RCV)\r\n");
     L("tray: entering message loop\r\n");
     while(GetMessageW(&msg,0,0,0)>0){ TranslateMessage(&msg); DispatchMessageW(&msg); }
     g_stop=1;
@@ -1109,7 +1153,7 @@ void __stdcall start(void){
      * called StartServiceCtrlDispatcher first and only drew the icon after it failed, which
      * on some machines stalls on a long SCM-connect timeout -- so the icon appeared late or,
      * on a hand double-click, seemed never to start. Go straight to the icon. */
-    L("\r\n=== WiFiWizardTray build=u52 (logon-session tray; direct start) ===\r\n");
+    L("\r\n=== WiFiWizardTray build=u62 (logon-session tray; XP LAN activity logic, icon only with an adapter) ===\r\n");
     g_isService = 0;
     run_tray();
 #endif
